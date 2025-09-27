@@ -1,0 +1,6 @@
+aws configure
+
+'''AWS Access Key ID: [Your AccessKey]
+AWS Secret Access Key: [Your SecretKey]
+Default region name: us-west-2
+Default output format: json'''
